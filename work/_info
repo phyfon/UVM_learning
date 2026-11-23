@@ -12,18 +12,19 @@ cModel Technology
 Z0 d/home/asicfab/a/jone2484/repos/uvm_learn
 T_opt
 !s11d counter_pkg /home/asicfab/a/jone2484/repos/uvm_learn/work 1 counter_if 1 /home/asicfab/a/jone2484/repos/uvm_learn/work 
-!s110 1794085365
-VJ7jDXeHIzNMH?8YlANAYI0
+!s110 1795385659
+VUMQzKT[bAIz9AHgX;z7Mm1
 04 6 4 work tb_top fast 0
-=1-1866dab9deaf-6aef91f4-80ae7-bd3f7
+=1-1866dab9deaf-6b03693b-28bf0-3cb65
 !s124 OEM100
 o-quiet -auto_acc_if_foreign -work work
 Z1 tCvgOpt 0
 n@_opt
 OL;O;2021.4;73
+R0
 Ycounter_if
 Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-Z3 !s110 1794085361
+Z3 !s110 1795385711
 !i10b 1
 !s100 IQE[jNESnEN5j4>=]7=LC2
 IAzm:CXM11VQ?e=^1oXW2=0
@@ -32,14 +33,14 @@ R0
 w1791764647
 8tb/counter_if.sv
 Ftb/counter_if.sv
-!i122 1
+!i122 11
 L0 4 0
 Z4 VDg1SIo80bB@j0V0VzS_@n1
 Z5 OL;L;2021.4;73
 r1
 !s85 0
 31
-Z6 !s108 1794085361.000000
+Z6 !s108 1795385711.000000
 !s107 tb/counter_if.sv|
 !s90 -sv|-work|work|tb/counter_if.sv|
 !i113 0
@@ -49,13 +50,13 @@ Xcounter_pkg
 !s115 counter_if
 R2
 Z8 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
-R3
+Z9 !s110 1795385712
 !i10b 1
-!s100 f9?lDgD[BKVPX=:o=7i2a1
-IiUP<5c@d1l?23<lKi^d]N2
+!s100 QN@zBFDZ7TPMF9heiGR>63
+Inl]PQELSQYoC[j]meHJ<F0
 S1
 R0
-w1794085354
+w1795385652
 8tb/counter_pkg.sv
 Ftb/counter_pkg.sv
 F/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
@@ -78,35 +79,60 @@ Ftb/counter_driver.sv
 Ftb/counter_monitor.sv
 Ftb/counter_agent.sv
 Ftb/counter_scoreboard.sv
+Ftb/counter_coverage.sv
 Ftb/counter_env.sv
 Ftb/counter_test.sv
 Ftb/counter_directed_tests.sv
-!i122 2
+!i122 13
 L0 1 0
-ViUP<5c@d1l?23<lKi^d]N2
+Vnl]PQELSQYoC[j]meHJ<F0
 R5
 r1
 !s85 0
 31
 R6
-!s107 tb/counter_directed_tests.sv|tb/counter_test.sv|tb/counter_env.sv|tb/counter_scoreboard.sv|tb/counter_agent.sv|tb/counter_monitor.sv|tb/counter_driver.sv|tb/counter_sequencer.sv|tb/counter_directed_sequences.sv|tb/counter_sequence.sv|tb/counter_transaction.sv|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|tb/counter_pkg.sv|
+!s107 tb/counter_directed_tests.sv|tb/counter_test.sv|tb/counter_env.sv|tb/counter_coverage.sv|tb/counter_scoreboard.sv|tb/counter_agent.sv|tb/counter_monitor.sv|tb/counter_driver.sv|tb/counter_sequencer.sv|tb/counter_directed_sequences.sv|tb/counter_sequence.sv|tb/counter_transaction.sv|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/package/eda/mg/questa2021.4/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|tb/counter_pkg.sv|
 !s90 -sv|-work|work|+incdir+tb|tb/counter_pkg.sv|
 !i113 0
 R7
-Z9 !s92 -sv -work work +incdir+tb -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+!s92 -sv -work work +incdir+tb -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vcounter_sva
+R2
+R3
+!i10b 1
+!s100 b3hzL>I`^YJO19TSAfz^X2
+ILPPNhV]E7aOO`B9g0?Szm2
+S1
+R0
+w1795384368
+8tb/counter_sva.sv
+Ftb/counter_sva.sv
+!i122 12
+L0 3 94
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 tb/counter_sva.sv|
+!s90 -sv|-work|work|tb/counter_sva.sv|
+!i113 0
+R7
 R1
 vsocetlib_counter
 R2
 R3
 !i10b 1
 !s100 ?JGW]Mh?8FPkdd;P^CAGz1
-IX4lngo7G`1UfY[IVozM1Z1
+I>65bj4zSZ9>Vb1bmZHIUT2
 S1
 R0
 w1794084595
 8src/counter.sv
 Fsrc/counter.sv
-!i122 0
+!i122 10
 L0 7 53
 R4
 R5
@@ -115,35 +141,35 @@ r1
 31
 R6
 !s107 src/counter.sv|
-!s90 -sv|-work|work|+incdir+include|src/counter.sv|
+!s90 -sv|-work|work|+cover=bcesft|src/counter.sv|
 !i113 0
-R7
-!s92 -sv -work work +incdir+include -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+!s102 +cover=bcesft
+o-sv -work work +cover=bcesft -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
 R1
 vtb_top
 R2
 R8
-DXx4 work 11 counter_pkg 0 22 iUP<5c@d1l?23<lKi^d]N2
-!s110 1794085362
+DXx4 work 11 counter_pkg 0 22 nl]PQELSQYoC[j]meHJ<F0
+R9
 !i10b 1
 !s100 DeUNGRZeL5geLPKCB[V]H0
-IAbgjPOhag3hg7OUODZNzl1
+IT4bIzBG;>hLb]fKN=[1191
 S1
 R0
 w1794083849
 8tb/counter_tb.sv
 Ftb/counter_tb.sv
-!i122 3
+!i122 14
 L0 3 44
 R4
 R5
 r1
 !s85 0
 31
-!s108 1794085362.000000
+!s108 1795385712.000000
 !s107 tb/counter_tb.sv|
-!s90 -sv|-work|work|+incdir+tb|tb/counter_tb.sv|
+!s90 -sv|-work|work|+define+COUNTER_ASSERTIONS|+incdir+tb|tb/counter_tb.sv|
 !i113 0
 R7
-R9
+!s92 -sv -work work +define+COUNTER_ASSERTIONS +incdir+tb -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
 R1

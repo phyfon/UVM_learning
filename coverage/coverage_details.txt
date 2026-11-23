@@ -1,0 +1,465 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_top/dut
+=== Design Unit: work.socetlib_counter
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         9         9         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File src/counter.sv
+------------------------------------IF Branch------------------------------------
+    28                                       515     Count coming in to IF
+    28              1                         24     
+    32              1                        491     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    42                                       940     Count coming in to IF
+    42              1                        338     
+    44              1                        425     
+    49              1                        177     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    45                                       425     Count coming in to IF
+    45              1                         33     
+    47              1                        392     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    53                                       940     Count coming in to IF
+    53              1                         61     
+    55              1                        879     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         2         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut --
+
+  File src/counter.sv
+----------------Focused Condition View-------------------
+Line       45 Item    1  ((count + 1) > overflow_val)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       53 Item    1  (n_count == overflow_val)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      14        14         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File src/counter.sv
+    27              1                        515     
+    29              1                         24     
+    30              1                         24     
+    33              1                        491     
+    34              1                        491     
+    38              1                        940     
+    39              1                        940     
+    40              1                        940     
+    43              1                        338     
+    46              1                         33     
+    48              1                        392     
+    50              1                        177     
+    54              1                         61     
+    56              1                        879     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         46        46         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_top/dut --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =         23 
+Toggled Node Count   =         23 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (46 of 46 bins)
+
+=================================================================================
+=== Instance: /counter_pkg
+=== Design Unit: work.counter_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          8        na        na        na
+            Covergroup Bins         44        44         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /counter_pkg/counter_coverage/counter_cg        100.00%        100          -    Covered              
+    covered/total bins:                                    44         44          -                      
+    missing/total bins:                                     0         44          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_operation                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset                                          23          1          -    Covered              
+        bin clear                                         248          1          -    Covered              
+        bin counting                                      281          1          -    Covered              
+        bin holding                                       143          1          -    Covered              
+    Coverpoint cp_threshold                           100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            4          1          -    Covered              
+        bin one                                            38          1          -    Covered              
+        bin small_                                        132          1          -    Covered              
+        bin medium_                                       349          1          -    Covered              
+        bin high                                          122          1          -    Covered              
+        bin maximum                                        50          1          -    Covered              
+    Coverpoint cp_count                               100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin every_count[0]                                359          1          -    Covered              
+        bin every_count[1]                                151          1          -    Covered              
+        bin every_count[2]                                 52          1          -    Covered              
+        bin every_count[3]                                 31          1          -    Covered              
+        bin every_count[4]                                 18          1          -    Covered              
+        bin every_count[5]                                 17          1          -    Covered              
+        bin every_count[6]                                 13          1          -    Covered              
+        bin every_count[7]                                 15          1          -    Covered              
+        bin every_count[8]                                 12          1          -    Covered              
+        bin every_count[9]                                 11          1          -    Covered              
+        bin every_count[10]                                11          1          -    Covered              
+        bin every_count[11]                                 1          1          -    Covered              
+        bin every_count[12]                                 1          1          -    Covered              
+        bin every_count[13]                                 1          1          -    Covered              
+        bin every_count[14]                                 1          1          -    Covered              
+        bin every_count[15]                                 1          1          -    Covered              
+    Coverpoint cp_overflow                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low                                           657          1          -    Covered              
+        bin high                                           38          1          -    Covered              
+    Coverpoint cp_transition                          100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset                                          23          1          -    Covered              
+        bin clear                                         248          1          -    Covered              
+        bin increment                                     268          1          -    Covered              
+        bin wrap                                           13          1          -    Covered              
+        bin hold                                          143          1          -    Covered              
+    Coverpoint cp_reset_priority                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset_without_competing_controls               21          1          -    Covered              
+        bin reset_overrides_controls                        2          1          -    Covered              
+    Coverpoint cp_clear_priority                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin clear_without_enable                          130          1          -    Covered              
+        bin clear_overrides_enable                        118          1          -    Covered              
+    Cross cx_operation_overflow                       100.00%        100          -    Covered              
+        covered/total bins:                                 7          7          -                      
+        missing/total bins:                                 0          7          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <clear,high>                                2          1          -    Covered              
+            bin <clear,low>                               246          1          -    Covered              
+            bin <holding,high>                              7          1          -    Covered              
+            bin <counting,high>                            29          1          -    Covered              
+            bin <holding,low>                             136          1          -    Covered              
+            bin <counting,low>                            252          1          -    Covered              
+            bin <reset,low>                                23          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin reset_cannot_overflow                0                     -    ZERO                 
+ Covergroup instance \/counter_pkg::counter_coverage::counter_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    44         44          -                      
+    missing/total bins:                                     0         44          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_operation                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset                                          23          1          -    Covered              
+        bin clear                                         248          1          -    Covered              
+        bin counting                                      281          1          -    Covered              
+        bin holding                                       143          1          -    Covered              
+    Coverpoint cp_threshold                           100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            4          1          -    Covered              
+        bin one                                            38          1          -    Covered              
+        bin small_                                        132          1          -    Covered              
+        bin medium_                                       349          1          -    Covered              
+        bin high                                          122          1          -    Covered              
+        bin maximum                                        50          1          -    Covered              
+    Coverpoint cp_count                               100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin every_count[0]                                359          1          -    Covered              
+        bin every_count[1]                                151          1          -    Covered              
+        bin every_count[2]                                 52          1          -    Covered              
+        bin every_count[3]                                 31          1          -    Covered              
+        bin every_count[4]                                 18          1          -    Covered              
+        bin every_count[5]                                 17          1          -    Covered              
+        bin every_count[6]                                 13          1          -    Covered              
+        bin every_count[7]                                 15          1          -    Covered              
+        bin every_count[8]                                 12          1          -    Covered              
+        bin every_count[9]                                 11          1          -    Covered              
+        bin every_count[10]                                11          1          -    Covered              
+        bin every_count[11]                                 1          1          -    Covered              
+        bin every_count[12]                                 1          1          -    Covered              
+        bin every_count[13]                                 1          1          -    Covered              
+        bin every_count[14]                                 1          1          -    Covered              
+        bin every_count[15]                                 1          1          -    Covered              
+    Coverpoint cp_overflow                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low                                           657          1          -    Covered              
+        bin high                                           38          1          -    Covered              
+    Coverpoint cp_transition                          100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset                                          23          1          -    Covered              
+        bin clear                                         248          1          -    Covered              
+        bin increment                                     268          1          -    Covered              
+        bin wrap                                           13          1          -    Covered              
+        bin hold                                          143          1          -    Covered              
+    Coverpoint cp_reset_priority                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset_without_competing_controls               21          1          -    Covered              
+        bin reset_overrides_controls                        2          1          -    Covered              
+    Coverpoint cp_clear_priority                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin clear_without_enable                          130          1          -    Covered              
+        bin clear_overrides_enable                        118          1          -    Covered              
+    Cross cx_operation_overflow                       100.00%        100          -    Covered              
+        covered/total bins:                                 7          7          -                      
+        missing/total bins:                                 0          7          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <clear,high>                                2          1          -    Covered              
+            bin <clear,low>                               246          1          -    Covered              
+            bin <holding,high>                              7          1          -    Covered              
+            bin <counting,high>                            29          1          -    Covered              
+            bin <holding,low>                             136          1          -    Covered              
+            bin <counting,low>                            252          1          -    Covered              
+            bin <reset,low>                                23          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin reset_cannot_overflow                0                     -    ZERO                 
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /counter_pkg/counter_coverage/counter_cg        100.00%        100          -    Covered              
+    covered/total bins:                                    44         44          -                      
+    missing/total bins:                                     0         44          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_operation                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset                                          23          1          -    Covered              
+        bin clear                                         248          1          -    Covered              
+        bin counting                                      281          1          -    Covered              
+        bin holding                                       143          1          -    Covered              
+    Coverpoint cp_threshold                           100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            4          1          -    Covered              
+        bin one                                            38          1          -    Covered              
+        bin small_                                        132          1          -    Covered              
+        bin medium_                                       349          1          -    Covered              
+        bin high                                          122          1          -    Covered              
+        bin maximum                                        50          1          -    Covered              
+    Coverpoint cp_count                               100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin every_count[0]                                359          1          -    Covered              
+        bin every_count[1]                                151          1          -    Covered              
+        bin every_count[2]                                 52          1          -    Covered              
+        bin every_count[3]                                 31          1          -    Covered              
+        bin every_count[4]                                 18          1          -    Covered              
+        bin every_count[5]                                 17          1          -    Covered              
+        bin every_count[6]                                 13          1          -    Covered              
+        bin every_count[7]                                 15          1          -    Covered              
+        bin every_count[8]                                 12          1          -    Covered              
+        bin every_count[9]                                 11          1          -    Covered              
+        bin every_count[10]                                11          1          -    Covered              
+        bin every_count[11]                                 1          1          -    Covered              
+        bin every_count[12]                                 1          1          -    Covered              
+        bin every_count[13]                                 1          1          -    Covered              
+        bin every_count[14]                                 1          1          -    Covered              
+        bin every_count[15]                                 1          1          -    Covered              
+    Coverpoint cp_overflow                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low                                           657          1          -    Covered              
+        bin high                                           38          1          -    Covered              
+    Coverpoint cp_transition                          100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset                                          23          1          -    Covered              
+        bin clear                                         248          1          -    Covered              
+        bin increment                                     268          1          -    Covered              
+        bin wrap                                           13          1          -    Covered              
+        bin hold                                          143          1          -    Covered              
+    Coverpoint cp_reset_priority                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset_without_competing_controls               21          1          -    Covered              
+        bin reset_overrides_controls                        2          1          -    Covered              
+    Coverpoint cp_clear_priority                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin clear_without_enable                          130          1          -    Covered              
+        bin clear_overrides_enable                        118          1          -    Covered              
+    Cross cx_operation_overflow                       100.00%        100          -    Covered              
+        covered/total bins:                                 7          7          -                      
+        missing/total bins:                                 0          7          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <clear,high>                                2          1          -    Covered              
+            bin <clear,low>                               246          1          -    Covered              
+            bin <holding,high>                              7          1          -    Covered              
+            bin <counting,high>                            29          1          -    Covered              
+            bin <holding,low>                             136          1          -    Covered              
+            bin <counting,low>                            252          1          -    Covered              
+            bin <reset,low>                                23          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin reset_cannot_overflow                0                     -    ZERO                 
+ Covergroup instance \/counter_pkg::counter_coverage::counter_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    44         44          -                      
+    missing/total bins:                                     0         44          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_operation                           100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset                                          23          1          -    Covered              
+        bin clear                                         248          1          -    Covered              
+        bin counting                                      281          1          -    Covered              
+        bin holding                                       143          1          -    Covered              
+    Coverpoint cp_threshold                           100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            4          1          -    Covered              
+        bin one                                            38          1          -    Covered              
+        bin small_                                        132          1          -    Covered              
+        bin medium_                                       349          1          -    Covered              
+        bin high                                          122          1          -    Covered              
+        bin maximum                                        50          1          -    Covered              
+    Coverpoint cp_count                               100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin every_count[0]                                359          1          -    Covered              
+        bin every_count[1]                                151          1          -    Covered              
+        bin every_count[2]                                 52          1          -    Covered              
+        bin every_count[3]                                 31          1          -    Covered              
+        bin every_count[4]                                 18          1          -    Covered              
+        bin every_count[5]                                 17          1          -    Covered              
+        bin every_count[6]                                 13          1          -    Covered              
+        bin every_count[7]                                 15          1          -    Covered              
+        bin every_count[8]                                 12          1          -    Covered              
+        bin every_count[9]                                 11          1          -    Covered              
+        bin every_count[10]                                11          1          -    Covered              
+        bin every_count[11]                                 1          1          -    Covered              
+        bin every_count[12]                                 1          1          -    Covered              
+        bin every_count[13]                                 1          1          -    Covered              
+        bin every_count[14]                                 1          1          -    Covered              
+        bin every_count[15]                                 1          1          -    Covered              
+    Coverpoint cp_overflow                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low                                           657          1          -    Covered              
+        bin high                                           38          1          -    Covered              
+    Coverpoint cp_transition                          100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset                                          23          1          -    Covered              
+        bin clear                                         248          1          -    Covered              
+        bin increment                                     268          1          -    Covered              
+        bin wrap                                           13          1          -    Covered              
+        bin hold                                          143          1          -    Covered              
+    Coverpoint cp_reset_priority                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset_without_competing_controls               21          1          -    Covered              
+        bin reset_overrides_controls                        2          1          -    Covered              
+    Coverpoint cp_clear_priority                      100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin clear_without_enable                          130          1          -    Covered              
+        bin clear_overrides_enable                        118          1          -    Covered              
+    Cross cx_operation_overflow                       100.00%        100          -    Covered              
+        covered/total bins:                                 7          7          -                      
+        missing/total bins:                                 0          7          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <clear,high>                                2          1          -    Covered              
+            bin <clear,low>                               246          1          -    Covered              
+            bin <holding,high>                              7          1          -    Covered              
+            bin <counting,high>                            29          1          -    Covered              
+            bin <holding,low>                             136          1          -    Covered              
+            bin <counting,low>                            252          1          -    Covered              
+            bin <reset,low>                                23          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin reset_cannot_overflow                0                     -    ZERO                 
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+

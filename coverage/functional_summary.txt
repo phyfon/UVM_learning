@@ -1,0 +1,9 @@
+Coverage Report Totals BY INSTANCES: Number of Instances 4
+
+    Enabled Coverage              Bins      Hits    Misses    Weight  Coverage
+    ----------------              ----      ----    ------    ------  --------
+    Covergroups                      1        na        na         1   100.00%
+        Coverpoints/Crosses          8        na        na         1        na
+            Covergroup Bins         44        44         0         1   100.00%
+Total coverage (filtered view): 100.00%
+

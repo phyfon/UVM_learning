@@ -1,0 +1,10 @@
+Coverage Report Totals BY INSTANCES: Number of Instances 4
+
+    Enabled Coverage              Bins      Hits    Misses    Weight  Coverage
+    ----------------              ----      ----    ------    ------  --------
+    Branches                         9         9         0         1   100.00%
+    Conditions                       2         2         0         1   100.00%
+    Statements                      14        14         0         1   100.00%
+    Toggles                         46        46         0         1   100.00%
+Total coverage (filtered view): 100.00%
+
